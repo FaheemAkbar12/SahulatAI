@@ -69,3 +69,15 @@ npm run build
 cd ..
 firebase deploy --only hosting
 ```
+
+## Deployment (Vercel)
+
+The repository contains a Vercel serverless FastAPI entrypoint in `api/index.py`.
+
+1. Import the repository into Vercel.
+2. Leave the framework and build settings as detected by `vercel.json`.
+3. Add `GEMINI_API_KEY` to Vercel Project Settings > Environment Variables if Gemini responses are required.
+4. Deploy.
+
+The frontend and API are served from the same Vercel domain, so `VITE_API_BASE_URL`
+does not need to be configured for normal deployments.
